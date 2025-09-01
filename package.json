@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "crawlee": "^3.14.1",
+    "playwright": "^1.55.0"
+  },
+  "name": "web-scrapping-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
